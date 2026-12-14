@@ -10,9 +10,10 @@ calibration, Benjamini–Hochberg FDR + Deflated Sharpe, cross-instrument correl
 random-effects meta-analysis, and a once-only locked out-of-sample gate — and the discipline to trust a
 negative result.
 
-> **Re-run (2026-09-27).** Two look-ahead paths in the engine were fixed on 2026-09-27 (take-profit
-> swings used before confirmation; a filled limit order cancelled by its own bar's close; a stop inside
-> the fill bar ignored). Every number on this page is from the full re-run on the corrected engine; the
+> **Re-run (2026-09-27).** Two look-ahead paths in the engine (take-profit swings used before
+> confirmation; a filled limit order cancelled by its own bar's close) and one optimistic fill
+> assumption (a stop inside the fill bar was ignored) were fixed on 2026-09-27. Every number on this
+> page is from the full re-run on the corrected engine; the
 > verdict, FALSIFIED (no replicable edge), held. Old → new values:
 > [`docs/ADDENDUM_2026-09-27.md`](docs/ADDENDUM_2026-09-27.md) §11 · [`RERUN_RUNBOOK.md`](RERUN_RUNBOOK.md).
 
